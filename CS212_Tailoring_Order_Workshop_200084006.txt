@@ -1,0 +1,8 @@
+Course: CS212 - Data Structures
+Project Title: Tailoring Order Workshop (Project 94)
+Practical Section: 7166
+Team Number: 94
+Student Name: Mohamed Mahmoud Rashad Habib Abdelnaby
+University ID: 200084006
+Team Members: Menna Ayman Abdulaziz ElSayed Lashin (200083245); Hana Ihab Mohamed Mohamed Iraqi (200072109); Mohamed Mahmoud Rashad Habib Abdelnaby (200084006); Mohamd Atef Atiya Ahmed Ibrahem Foda (200067712); Shahd Yahia Abdel Wahab Ahmed (200083631); Wissam Salim Abdelaal Khalifa Masoud (200062169)
+Project URL: TODO - paste the project link here after uploading
