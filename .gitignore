@@ -1,0 +1,14 @@
+build/
+.vs/
+Debug/
+Release/
+x64/
+*.obj
+*.pdb
+*.ilk
+*.suo
+*.user
+*.exe
+tailoring
+Tests/core_tests
+Tests/core_tests.exe

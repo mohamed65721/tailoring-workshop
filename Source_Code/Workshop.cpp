@@ -470,11 +470,11 @@ void Workshop::loadSampleData() {
         return;
     }
     Customer cs[] = {
-        {1, "Sample Customer 1",   "00000000001", {102, 88, 98, 46, 62, 75}},
-        {2, "Sample Customer 2",       "00000000002", {90, 72, 96, 39, 58, 110}},
-        {3, "Sample Customer 3",    "00000000003", {110, 95, 104, 48, 64, 78}},
-        {4, "Sample Customer 4",   "00000000004", {86, 68, 92, 37, 56, 105}},
-        {5, "Sample Customer 5","00000000005", {98, 84, 96, 45, 61, 104}}
+        {1, "Ahmed Hassan",   "01012345678", {102, 88, 98, 46, 62, 75}},
+        {2, "Mona Ali",       "01198765432", {90, 72, 96, 39, 58, 110}},
+        {3, "Omar Khaled",    "01234567890", {110, 95, 104, 48, 64, 78}},
+        {4, "Sara Mahmoud",   "01556677889", {86, 68, 92, 37, 56, 105}},
+        {5, "Youssef Ibrahim","01099887766", {98, 84, 96, 45, 61, 104}}
     };
     for (int i = 0; i < 5; i++) { customers.insert(cs[i]); usedCustomer[cs[i].id] = true; }
     nextCustomerID = 6;

@@ -1,0 +1,64 @@
+*************************************************
+*        TAILORING ORDER WORKSHOP SYSTEM        *
+*         CS212 Data Structures Project         *
+*************************************************
+
+================== MAIN MENU ==================
+  1. Customers
+  2. Orders
+  3. Workshop floor (sewing)
+  4. Reports & sorting
+  5. Load sample data (demo)
+  0. Exit
+Select: 
+--- Load Sample Data ---
+  [OK] Loaded 5 customers and 7 orders (all waiting in the sewing queue).
+
+================== MAIN MENU ==================
+  1. Customers
+  2. Orders
+  3. Workshop floor (sewing)
+  4. Reports & sorting
+  5. Load sample data (demo)
+  0. Exit
+Select: 
+========== REPORTS (BST + Insertion Sort) ==========
+  1. All orders - Inorder (by Order ID)
+  2. All orders - Preorder
+  3. All orders - Postorder
+  4. Orders sorted by due date
+  5. Orders sorted by price
+  6. Orders sorted by customer ID
+  7. Workshop statistics
+  8. B+ Tree range search
+  0. Back
+Select:   Minimum order ID:   Maximum order ID: OrderID CustID  Garment      Alteration            Price     Due Date    Status
+-----------------------------------------------------------------------------------
+1001    4       Abaya        Hem length            120.00    2026-12-10  Waiting
+1002    2       Dress        Take in waist 2 cm    150.00    2026-12-11  Waiting
+1003    5       Shirt        Slim fit sides        90.00     2026-12-12  Waiting
+1005    1       Trousers     Shorten 3 cm          80.00     2026-12-14  Waiting
+1006    2       Skirt        Replace zipper        60.00     2026-12-13  Waiting
+1007    1       Suit Jacket  Let out chest 2 cm    250.00    2026-12-17  Waiting
+1008    3       Suit Jacket  Adjust sleeves        220.00    2026-12-19  Waiting
+  B+ Tree matches: 7
+
+========== REPORTS (BST + Insertion Sort) ==========
+  1. All orders - Inorder (by Order ID)
+  2. All orders - Preorder
+  3. All orders - Postorder
+  4. Orders sorted by due date
+  5. Orders sorted by price
+  6. Orders sorted by customer ID
+  7. Workshop statistics
+  8. B+ Tree range search
+  0. Back
+Select: 
+================== MAIN MENU ==================
+  1. Customers
+  2. Orders
+  3. Workshop floor (sewing)
+  4. Reports & sorting
+  5. Load sample data (demo)
+  0. Exit
+Select: Are you sure you want to exit? All data will be lost. (y/n): Goodbye!

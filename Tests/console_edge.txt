@@ -1,0 +1,14 @@
+*************************************************
+*        TAILORING ORDER WORKSHOP SYSTEM        *
+*         CS212 Data Structures Project         *
+*************************************************
+
+================== MAIN MENU ==================
+  1. Customers
+  2. Orders
+  3. Workshop floor (sewing)
+  4. Reports & sorting
+  5. Load sample data (demo)
+  0. Exit
+Select:   [!] Invalid input. Please enter a whole number.
+Select: Are you sure you want to exit? All data will be lost. (y/n): Goodbye!

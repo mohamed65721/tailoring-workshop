@@ -1,0 +1,245 @@
+
+--- Load Sample Data ---
+  [OK] Loaded 5 customers and 7 orders (all waiting in the sewing queue).
+
+--- Sew Next Garment (dequeue -> push) ---
+  [OK] Finished: order 1005 (Trousers - Shorten 3 cm) for Ahmed Hassan.
+  Ready for pickup. Remaining in queue: 6
+
+--- Sew Next Garment (dequeue -> push) ---
+  [OK] Finished: order 1002 (Dress - Take in waist 2 cm) for Mona Ali.
+  Ready for pickup. Remaining in queue: 5
+
+--- Undo Last Finished Alteration (pop) ---
+  [OK] Undo: order 1002 returned to the sewing queue for rework (position 6).
+
+--- Deliver Order to Customer ---
+  Order ID:   [OK] Order 1005 delivered to Ahmed Hassan. Amount collected: 80.00
+
+--- Recently Finished Alterations Awaiting Pickup (top -> bottom) ---
+  (No finished alterations yet.)
+
+--- Delete Customer ---
+  Customer ID:   [!] Cannot delete: customer has 2 recorded order(s). Delete closed order records first.
+
+--- Delete Order Record (BST delete) ---
+  Order ID:   Permanently delete order 1005? (y/n):   [OK] Order 1005 deleted. Orders in BST: 6
+  Minimum order ID:   Maximum order ID: OrderID CustID  Garment      Alteration            Price     Due Date    Status
+-----------------------------------------------------------------------------------
+1001    4       Abaya        Hem length            120.00    2026-12-10  Waiting
+1002    2       Dress        Take in waist 2 cm    150.00    2026-12-11  Waiting
+1003    5       Shirt        Slim fit sides        90.00     2026-12-12  Waiting
+1006    2       Skirt        Replace zipper        60.00     2026-12-13  Waiting
+1007    1       Suit Jacket  Let out chest 2 cm    250.00    2026-12-17  Waiting
+1008    3       Suit Jacket  Adjust sleeves        220.00    2026-12-19  Waiting
+  B+ Tree matches: 6
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   [!] Order ID 1005 already exists or was previously used. Choose a new ID.
+  Minimum order ID:   Maximum order ID:   No orders in this range.
+  B+ Tree matches: 0
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1010 created and added to the sewing queue (position 7).
+  Minimum order ID:   Maximum order ID: OrderID CustID  Garment      Alteration            Price     Due Date    Status
+-----------------------------------------------------------------------------------
+1010    1       Shirt        New hem               75.00     2026-12-12  Waiting
+  B+ Tree matches: 1
+
+--- Recently Finished Alterations Awaiting Pickup (top -> bottom) ---
+  (No finished alterations yet.)
+
+--- Workshop Statistics ---
+  Customers (Linked List) : 5
+  Orders (BST)            : 7   | BST height (edges): 2
+     Waiting   : 7
+     Finished  : 0
+     Delivered : 0
+     Cancelled : 0
+  Sewing queue (Queue)    : 7 / 20
+  Finished awaiting pickup (Stack): 0
+  Revenue collected       : 80.00
+  Revenue pending         : 965.00
+
+--- Add New Customer ---
+  Customer ID (1-99999, 0 = auto):   Full name (English):   [!] Invalid name. Use English letters, spaces, hyphens or apostrophes (2-40 characters).
+  Full name (English):   [!] Invalid name. Use English letters, spaces, hyphens or apostrophes (2-40 characters).
+  Full name (English):   Phone:   [!] Enter an Egyptian mobile (010/011/012/015, 11 digits) or + international mobile number.
+  Phone:   Enter measurements in cm:
+    Chest    :   [!] Please enter a value between 30.00 and 250.00.
+    Chest    :     Waist    :     Hips     :     Shoulder :     Sleeve   :     Length   :   [OK] Customer Jane Doe (ID 6) added. Total customers: 6
+
+--- Delete Customer ---
+  Customer ID:   Delete Jane Doe? (y/n):   [OK] Customer Jane Doe deleted. Total customers: 5
+
+--- Add New Customer ---
+  Customer ID (1-99999, 0 = auto):   [!] Customer ID 6 already exists or was previously used. Choose a new ID.
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Type the garment name:   [!] Enter descriptive English text containing at least one letter.
+  Type the garment name:   Alteration required:   [!] Enter descriptive English text containing at least one letter.
+  Alteration required:   Price:   [!] Invalid input. Please enter a number (e.g. 95.5).
+  Price:   [!] Invalid input. Please enter a number (e.g. 95.5).
+  Price:   Due date (YYYY-MM-DD):   [!] Invalid date. Use format YYYY-MM-DD (e.g. 2026-12-15).
+  Due date (YYYY-MM-DD):   [!] Due date cannot be in the past.
+  Due date (YYYY-MM-DD):   [OK] Order 1011 created and added to the sewing queue (position 8).
+
+--- Deliver Order to Customer ---
+  Order ID:   [!] Order is Waiting; only FINISHED orders can be delivered.
+
+--- Cancel Order ---
+  Order ID:   Cancel order 1011? (y/n):   [OK] Order 1011 cancelled and removed from the sewing queue. Queue size: 7
+
+--- Delete Order Record (BST delete) ---
+  Order ID:   Permanently delete order 1011? (y/n):   [OK] Order 1011 deleted. Orders in BST: 7
+  Minimum order ID:   Maximum order ID: OrderID CustID  Garment      Alteration            Price     Due Date    Status
+-----------------------------------------------------------------------------------
+1010    1       Shirt        New hem               75.00     2026-12-12  Waiting
+  B+ Tree matches: 1
+
+--- Sew Next Garment (dequeue -> push) ---
+  [OK] Finished: order 1008 (Suit Jacket - Adjust sleeves) for Omar Khaled.
+  Ready for pickup. Remaining in queue: 6
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1100 created and added to the sewing queue (position 7).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1101 created and added to the sewing queue (position 8).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1102 created and added to the sewing queue (position 9).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1103 created and added to the sewing queue (position 10).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1104 created and added to the sewing queue (position 11).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1105 created and added to the sewing queue (position 12).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1106 created and added to the sewing queue (position 13).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1107 created and added to the sewing queue (position 14).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1108 created and added to the sewing queue (position 15).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1109 created and added to the sewing queue (position 16).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1110 created and added to the sewing queue (position 17).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1111 created and added to the sewing queue (position 18).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1112 created and added to the sewing queue (position 19).
+
+--- Place New Order ---
+  Customer ID:   Customer: Ahmed Hassan
+  Measurements (cm): chest 102.0 | waist 88.0 | hips 98.0 | shoulder 46.0 | sleeve 62.0 | length 75.0
+  Order ID (1-99999, 0 = auto):   Garment type: 1) Shirt  2) Trousers  3) Dress  4) Suit Jacket
+                5) Abaya  6) Skirt     7) Other
+  Choice:   Alteration required:   Price:   Due date (YYYY-MM-DD):   [OK] Order 1113 created and added to the sewing queue (position 20).
+
+--- Sewing Queue (front -> rear) ---
+Pos  OrderID CustID  Garment      Alteration            Price     Due Date    Status
+-----------------------------------------------------------------------------------
+1    1001    4       Abaya        Hem length            120.00    2026-12-10  Waiting
+2    1003    5       Shirt        Slim fit sides        90.00     2026-12-12  Waiting
+3    1007    1       Suit Jacket  Let out chest 2 cm    250.00    2026-12-17  Waiting
+4    1006    2       Skirt        Replace zipper        60.00     2026-12-13  Waiting
+5    1002    2       Dress        Take in waist 2 cm    150.00    2026-12-11  Waiting
+6    1010    1       Shirt        New hem               75.00     2026-12-12  Waiting
+7    1100    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+8    1101    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+9    1102    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+10   1103    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+11   1104    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+12   1105    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+13   1106    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+14   1107    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+15   1108    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+16   1109    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+17   1110    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+18   1111    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+19   1112    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+20   1113    1       Shirt        Hem                   50.00     2026-12-11  Waiting
+  Waiting: 20 / 20  (FULL)
+
+--- Undo Last Finished Alteration (pop) ---
+  [!] Sewing queue is full; cannot return the garment right now.
+
+--- Sew Next Garment (dequeue -> push) ---
+  [OK] Finished: order 1001 (Abaya - Hem length) for Sara Mahmoud.
+  Ready for pickup. Remaining in queue: 19
+
+--- Undo Last Finished Alteration (pop) ---
+  [OK] Undo: order 1001 returned to the sewing queue for rework (position 20).

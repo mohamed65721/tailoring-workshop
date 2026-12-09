@@ -10,8 +10,7 @@
 //     BST         -> order lookup by order ID
 //     Insertion Sort  -> order reports sorted by due date / price
 //
-//  Compile:  g++ -std=c++11 -Wall main.cpp -o tailoring
-//  Run:      ./tailoring        (Windows: tailoring.exe)
+//  Build and run: see ../README.md (all source modules are required).
 // ============================================================
 #include <iostream>
 #include "Workshop.h"
