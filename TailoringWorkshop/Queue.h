@@ -22,59 +22,26 @@ private:
     int capacity;
 
 public:
-    explicit Queue(int cap = 20) : frontNode(nullptr), rearNode(nullptr), count(0), capacity(cap) {}
+    explicit Queue(int cap = 20);
 
-    ~Queue() {
-        int dummy;
-        while (dequeue(dummy)) {}
-    }
+    ~Queue();
 
     // O(1): add at the rear. Returns false if the queue is full.
-    bool enqueue(int value) {
-        if (isFull()) return false;
-        Node* n = new Node;
-        n->data = value;
-        n->next = nullptr;
-        if (isEmpty()) frontNode = rearNode = n;
-        else {
-            rearNode->next = n;
-            rearNode = n;
-        }
-        count++;
-        return true;
-    }
+    bool enqueue(int value);
 
     // O(1): remove from the front. Returns false if the queue is empty.
-    bool dequeue(int& out) {
-        if (isEmpty()) return false;
-        Node* temp = frontNode;
-        out = temp->data;
-        frontNode = frontNode->next;
-        if (frontNode == nullptr) rearNode = nullptr;  // queue became empty
-        delete temp;
-        count--;
-        return true;
-    }
+    bool dequeue(int& out);
 
     // O(1): read the front without removing it
-    bool front(int& out) const {
-        if (isEmpty()) return false;
-        out = frontNode->data;
-        return true;
-    }
+    bool front(int& out) const;
 
-    bool isEmpty() const { return frontNode == nullptr; }
-    bool isFull() const { return count >= capacity; }
-    int size() const { return count; }
-    int getCapacity() const { return capacity; }
+    bool isEmpty() const;
+    bool isFull() const;
+    int size() const;
+    int getCapacity() const;
 
     // O(n): copies items from front to rear (used for display only)
-    int copyTo(int arr[], int maxSize) const {
-        int i = 0;
-        for (Node* cur = frontNode; cur != nullptr && i < maxSize; cur = cur->next)
-            arr[i++] = cur->data;
-        return i;
-    }
+    int copyTo(int arr[], int maxSize) const;
 };
 
 #endif

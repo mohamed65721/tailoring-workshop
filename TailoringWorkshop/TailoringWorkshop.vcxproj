@@ -20,15 +20,22 @@
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <ItemDefinitionGroup>
     <ClCompile><WarningLevel>Level3</WarningLevel><SDLCheck>true</SDLCheck><ConformanceMode>true</ConformanceMode><LanguageStandard>stdcpp17</LanguageStandard></ClCompile>
-    <Link><SubSystem>Console</SubSystem><AdditionalDependencies>user32.lib;gdi32.lib;%(AdditionalDependencies)</AdditionalDependencies><GenerateDebugInformation>true</GenerateDebugInformation></Link>
+    <Link><SubSystem>Console</SubSystem><GenerateDebugInformation>true</GenerateDebugInformation></Link>
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="GUI.cpp" />
+    <ClCompile Include="BPlusTree.cpp" />
+    <ClCompile Include="CustomerList.cpp" />
+    <ClCompile Include="InputUtils.cpp" />
+    <ClCompile Include="Models.cpp" />
+    <ClCompile Include="OrderBST.cpp" />
+    <ClCompile Include="Queue.cpp" />
+    <ClCompile Include="Sorting.cpp" />
+    <ClCompile Include="Stack.cpp" />
+    <ClCompile Include="Workshop.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Workshop.h" />
-    <ClInclude Include="GUI.h" />
     <ClInclude Include="BPlusTree.h" />
     <ClInclude Include="OrderBST.h" />
     <ClInclude Include="CustomerList.h" />

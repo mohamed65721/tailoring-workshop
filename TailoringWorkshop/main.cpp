@@ -15,9 +15,7 @@
 // ============================================================
 #include <iostream>
 #include "Workshop.h"
-#ifdef _WIN32
-#include "GUI.h"
-#endif
+
 using namespace std;
 
 void customersMenu(Workshop& w) {
@@ -126,19 +124,12 @@ int main() {
              << "  3. Workshop floor (sewing)\n"
              << "  4. Reports & sorting\n"
              << "  5. Load sample data (demo)\n"
-#ifdef _WIN32
-             << "  6. Open graphical interface\n"
-#endif
+
              << "  0. Exit\n";
-        #ifdef _WIN32
-        int ch = readInt("Select: ", 0, 6);
-#else
+
         int ch = readInt("Select: ", 0, 5);
-#endif
         switch (ch) {
-#ifdef _WIN32
-            case 6: runGUI(workshop); break;
-#endif
+
             case 1: customersMenu(workshop); break;
             case 2: ordersMenu(workshop); break;
             case 3: floorMenu(workshop); break;
