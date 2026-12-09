@@ -1,4 +1,0 @@
-# Windows scripts and Visual Studio files are stored with CRLF and never converted
-*.bat -text
-*.sln -text
-*.vcxproj -text
